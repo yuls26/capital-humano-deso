@@ -1,0 +1,25 @@
+### 1. Probar Login del Consultor (ADMIN / admin123)
+POST http://localhost:8081/api/auth/consultor
+Content-Type: application/json
+
+{
+  "username": "ADMIN",
+  "password": "admin123"
+}
+
+### 2. Crear una Opción de Respuesta (Escala Likert)
+POST http://localhost:8081/api/opciones-respuesta
+Content-Type: application/json
+
+{
+  "nombre": "Escala Acuerdo",
+  "descripcion": "Escala de 3 niveles para evaluación",
+  "items": [
+    { "ordenVisualizacion": 1, "descripcion": "Nunca" },
+    { "ordenVisualizacion": 2, "descripcion": "A veces" },
+    { "ordenVisualizacion": 3, "descripcion": "Siempre" }
+  ]
+}
+
+### 3. Listar Opciones de Respuesta creadas
+GET http://localhost:8081/api/opciones-respuesta

@@ -1,0 +1,9 @@
+api/target/
+.idea/
+*.iml
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env*.local
+.DS_Store
+Thumbs.db
