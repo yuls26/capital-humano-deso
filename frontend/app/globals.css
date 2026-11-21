@@ -1,8 +1,6 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
 
 body {
-  color: #0f172a; /* Texto oscuro por defecto */
-  background-color: #f8fafc; /* Fondo clarito */
+  color: #0f172a;
+  background-color: #f8fafc;
 }
